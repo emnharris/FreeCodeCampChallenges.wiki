@@ -61,13 +61,16 @@
 
 ```
 <!-- an example of an external link -->
+
 <a href="https://imagesource.com/image.jpg">`This is a link to a cat picture.`</a>
 ``` 
 
 `#id` — tag to link to internal content (e.g., farther down the same page)
 
 ```
-<!-- an example of an internal link; note the use of a tag and href -->
+<!-- an example of an internal link
+note the use of a tag must be assigned an id -->
+
 <a href="#contents">Contents</a>
 <h2 id="contents">Contents</h2>
 ```
