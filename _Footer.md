@@ -1,1 +1,1 @@
-Follow me on freecodecamp @ [em-dash-codes](https://www.freecodecamp.org/em-dash)
+Follow me on freecodecamp @ [em-dash-codes](https://www.freecodecamp.org/em-dash-codes)
