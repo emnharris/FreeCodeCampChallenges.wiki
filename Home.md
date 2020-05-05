@@ -1,5 +1,8 @@
-Welcome to the free-code-camp wiki!
+![logo](https://github.com/emnharris/FreeCodeCampChallenges/blob/master/fCC-logo.png)
+# Welcome to the free-code-camp wiki!
 
-Currently, I'm working on the [Responsive Web Design Certification](https://www.freecodecamp.org/learn). Check out the sidebar to navigate to cheatsheets I've created for the various lessons in the Responsive Web Design curriculum.
+I recently completed the [Responsive Web Design Certification](https://www.freecodecamp.org/learn) and am now working on learning JavaScript Algorithms and Data Structures.
 
-The repo will hold practice documents and the portfolio projects I'll eventually complete for Free Code Camp.
+Check out the sidebar to navigate to cheatsheets I've created for the various lessons in the Responsive Web Design curriculum.
+
+Check out the repo to view my portfolio projects.
