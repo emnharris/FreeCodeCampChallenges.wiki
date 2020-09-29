@@ -144,3 +144,6 @@ Note you must have an anchor location or tag id set up to link to -->
 `<label>` `</label>` — surround an `<input>` line with these tags to make it a checkbox option
 
 `type="checkbox"` — set to checkbox inside `<input>` tag
+***
+![CC BY SA](https://github.com/emnharris/FreeCodeCampChallenges/blob/master/wiki/CC-BY-SA_icon_white.png)
+
