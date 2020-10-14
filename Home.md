@@ -3,7 +3,7 @@
 # FreeCodeCampChallenges
 This repository is a collection of challenges I've completed through FreeCodeCamp.org, a free 2000-hour curruculum for web development. FreeCodeCamp offers 10 subject areas that are 300 hours of curriculum each. Successfully building five projects is required to earn a certification in any area.
 
-Currently, I've earned the Responsive Web Design Certification.
+Currently, I've earned the [Responsive Web Design Certification](https://www.freecodecamp.org/certification/em-dash-codes/responsive-web-design).
 
 ## Responsive Web Design projects
 Each of the pages I built to complete this certification were created solely with HTML, CSS, and a bit of JavaScript without the use of any frameworks.
